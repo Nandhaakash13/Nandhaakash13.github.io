@@ -1,0 +1,5 @@
+{
+  "name": "Gemini-Powered Interactive Portfolio",
+  "description": "An innovative, AI-enhanced personal portfolio for Nandhaakash M, rebuilt with React and Tailwind CSS. It features a custom animated cursor, a dynamic skills radar chart, and an interactive AI assistant powered by the Gemini API to answer visitor questions.",
+  "requestFramePermissions": []
+}
